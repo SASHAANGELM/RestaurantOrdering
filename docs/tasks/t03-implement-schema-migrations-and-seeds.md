@@ -16,7 +16,7 @@ A fresh DB migrates and seeds; a second migration/seed/restart does not duplicat
 
 ## Completion record
 
-Completed 2026-10-18. See [verification results](#verification) and [database commands](../../README.md#database). Added 51 real-file persistence tests; all 128 unit tests, uncached frontend/backend builds, root quality checks, frozen install, migration checks, compiled startup/restart smoke, and existing Chromium E2E test pass.
+Completed 2026-10-18. See [verification results](#verification) and [database commands](../development-guide.md#database). Added 51 real-file persistence tests; all 128 unit tests, uncached frontend/backend builds, root quality checks, frozen install, migration checks, compiled startup/restart smoke, and existing Chromium E2E test pass.
 
 ## Verification
 
@@ -47,6 +47,6 @@ Real-file cases cover fresh and repeat migration, a failed migration rolled back
 
 All persistence tests and CLI/startup smoke checks used temporary OS directories that were removed afterward; E2E used memory. No development database was created or modified. The frontend remains the workspace placeholder; its production bundle stays within the existing budgets.
 
-The task completion rule now lives in root [AGENTS.md](../../AGENTS.md), the [README](../../README.md#commands), and the [task index](README.md): both frontend/backend unit tests and both production builds must pass before completing an implementation task. `pnpm check` includes these plus lint, typechecking, and contract tests.
+The task completion rule now lives in root [AGENTS.md](../../AGENTS.md), the [development guide](../development-guide.md#commands), and the [task index](README.md): both frontend/backend unit tests and both production builds must pass before completing an implementation task. `pnpm check` includes these plus lint, typechecking, and contract tests.
 
 Implementation references: [Drizzle generated migrations](https://orm.drizzle.team/docs/drizzle-kit-generate) and [Drizzle constraints/indexes](https://orm.drizzle.team/docs/indexes-constraints). SQLite CHECK bounds are rendered as SQL literals in generated DDL, with runtime query values still bound normally.

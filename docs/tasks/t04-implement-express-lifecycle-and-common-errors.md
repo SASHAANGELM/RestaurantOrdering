@@ -16,7 +16,7 @@ Configuration/migration failures fail startup clearly; ready/live endpoints beha
 
 ## Completion record
 
-Completed 2026-10-18. See [verification results](#verification) and [backend lifecycle/settings](../../README.md#backend-lifecycle-and-health). Added 57 backend tests; all 185 unit tests, uncached root quality checks and frontend/backend production builds, compiled configuration/migration/signal/restart smoke checks, and the existing Chromium E2E test pass. Socket.IO transport implementation remains T08; its lifecycle attachment and forced upgraded-connection cleanup are covered here.
+Completed 2026-10-18. See [verification results](#verification) and [backend lifecycle/settings](../development-guide.md#backend-lifecycle-and-health). Added 57 backend tests; all 185 unit tests, uncached root quality checks and frontend/backend production builds, compiled configuration/migration/signal/restart smoke checks, and the existing Chromium E2E test pass. Socket.IO transport implementation remains T08; its lifecycle attachment and forced upgraded-connection cleanup are covered here.
 
 ## Verification
 

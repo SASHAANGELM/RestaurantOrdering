@@ -1,6 +1,6 @@
 # Restaurant Ordering — implementation documentation
 
-Architecture and implementation documentation, prepared on 2026-10-18. The application, two-service deployment, reliability/performance checks, and CI configuration are implemented. Start with the [root README](../README.md) for startup, the two-browser demonstration, trade-offs, and production follow-up. The [task index](tasks/README.md) records current status; [T15](tasks/t15-complete-reliability-performance-and-ci-verification.md#verification) records application validation, and [T16](tasks/t16-complete-readme-and-handoff.md) records the final handoff.
+Architecture and implementation documentation, prepared on 2026-10-18. The application, two-service deployment, reliability/performance checks, and CI configuration are implemented. Start with the [project README](../README.md) for the live demo and quick start. See the [development guide](development-guide.md) for detailed setup, the two-browser walkthrough, trade-offs, and production follow-up. The [task index](tasks/README.md) records current status; [T15](tasks/t15-complete-reliability-performance-and-ci-verification.md#verification) records application validation, and [T16](tasks/t16-complete-readme-and-handoff.md) records the final handoff.
 
 For the next task or the full task list, always read the
 [task index](tasks/README.md) first. Open individual task files as needed. Each
